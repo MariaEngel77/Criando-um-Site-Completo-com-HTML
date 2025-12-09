@@ -1,0 +1,142 @@
+html, body {
+    margin: 0;
+}
+body {
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+}
+
+.wrapper {
+    width: 1200px;
+    display: flex;
+    margin: 0 auto;
+    background-color: #f5f0d3;
+}
+.main {
+    display: flex;
+    flex-flow: column;
+    width: 85%;
+}
+.menu {
+    width: 15%;
+    background-color: #cdf4d8;
+    padding: 10px 20px px;
+}
+.indice-menu {
+    list-style: none;
+}
+.header {
+    height: 300px; 
+    background-image: url("img\ pagina\ principal.png"); 
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat; 
+    display: flex;
+    align-items: center; 
+    justify-content: center; 
+    color: rgb(42, 5, 54);
+    font-size: 32px;
+}
+.header-about{
+    height: 300px; 
+    background-image: url("img\ fachada\ clinica.png"); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    display: flex;
+    align-items: center; 
+    justify-content: center; 
+    color: rgb(42, 5, 54);
+    font-size: 32px;
+}
+.header-time {
+    height: 300px; /* tamanho do header */
+    background-image: url("img\ horario.png"); /* caminho da imagem */
+    background-size: cover; /* ajusta a imagem para cobrir todo o espaço */
+    background-position: center; /* centraliza */
+    background-repeat: no-repeat; /* não repete */
+    display: flex;
+    align-items: center; /* centraliza vertical o texto */
+    justify-content: center; /* centraliza horizontal o texto */
+    color: rgb(42, 5, 54);
+    font-size: 32px;
+}
+.header-price {
+    height: 300px; /* tamanho do header */
+    background-image: url("img\ preço.png"); /* caminho da imagem */
+    background-size: cover; /* ajusta a imagem para cobrir todo o espaço */
+    background-position: center; /* centraliza */
+    background-repeat: no-repeat; /* não repete */
+    display: flex;
+    align-items: center; /* centraliza vertical o texto */
+    justify-content: center; /* centraliza horizontal o texto */
+    color: rgb(42, 5, 54);
+    font-size: 32px;
+}
+.header-contact {
+    height: 300px; /* tamanho do header */
+    background-image: url("img\ contato.png"); /* caminho da imagem */
+    background-size: cover; /* ajusta a imagem para cobrir todo o espaço */
+    background-position: center; /* centraliza */
+    background-repeat: no-repeat; /* não repete */
+    display: flex;
+    align-items: center; /* centraliza vertical o texto */
+    justify-content: center; /* centraliza horizontal o texto */
+    color: rgb(42, 5, 54);
+    font-size: 32px;
+}
+.content {
+    display: grid;
+    background-color: rgb(217, 236, 241);
+    min-height: 300px;
+    padding: 20px;
+}
+table {
+    -webkit-box-shadow: 13px 14px 19px 2px rgba(15, 25, 222, 0.73); 
+    box-shadow: 13px 14px 19px 2px rgba(4, 140, 126, 0.73);
+}
+table tbody tr:nth-child(even) td {
+    background-color: #f1f1f1;
+}
+table tbody tr:hover td {
+    background-color: #e9e9e9;
+    cursor: pointer
+}
+.content p {
+    font-size: 20px;
+    text-align: justify;
+}
+#formulario {
+    display: grid;
+}
+.button {
+    display: flex;
+}
+.footer {
+    display: flex; /* Ativa o Flexbox para alinhar os filhos (ul) em linha */
+    justify-content: space-around; /* Distribui o espaço igualmente entre as listas */
+    gap: 20px; 
+    background-color: #b8edf0;
+    min-height: 150px;
+}
+.contact-info {
+            display: flex;
+            justify-content: space-around;
+            gap: 20px; /* Adiciona um espaço entre as colunas */
+}
+.form-buttons {
+            display: flex;
+            margin-top: 10px;
+            margin-bottom: 20px;
+            gap: 20px;
+}
+.map-container {
+    text-align: center;
+}
+.adress {
+    list-style: none;
+}
+.logo {
+    width: 127px;
+}
